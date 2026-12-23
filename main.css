@@ -10,33 +10,34 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-}
+    }
 
 .card {
     width: 920px;
     height: 509px;
     background-color: white;
     border-radius: 20px;
-
     display: flex;
     justify-content: center;
 }
 
 .faq {
-    width: 340px;
+    width: 350px;
     padding-top: 70px;
 }
 
 .faq h1 {
     font-size: 32px;
     text-align: center;
-    margin-bottom: 28px;
-    color: #1d1e35;
+    margin-bottom: 30px;
+    color: #1E1F36;
+    font-weight: 700;
+    line-height: 100%;
 }
 
 details {
-    border-bottom: 1px solid #e7e7e9;
-    padding: 13px 0;
+    border-bottom: 1px solid #E8E8EA;
+    padding: 15px 0;
 }
 
 summary {
@@ -47,6 +48,8 @@ summary {
     list-style: none;
     position: relative;
     padding-right: 20px;
+    font-style: Bold;
+    line-height: 100%;
 }
 
 summary::-webkit-details-marker {
@@ -57,8 +60,8 @@ summary::after {
     content: "";
     width: 6px;
     height: 6px;
-    border-right: 2px solid #f47c57;
-    border-bottom: 2px solid #f47c57;
+    border-right: 2px solid #F47B56;
+    border-bottom: 2px solid #F47B56;
     position: absolute;
     right: 5px;
     top: 2px;
@@ -78,35 +81,5 @@ details p {
     line-height: 1.5;
     color: #787887;
     margin-top: 10px;
-}
-
-
-
-3. როგორ მუშაობს გახსნა-დახურვა?
-აქ საინტერესოა HTML-ის ორი თეგი:
-- <details> — ქმნის გასახსნელ და დასახურ ბლოკს.
-- <summary> — არის კითხვა, რომელზეც დაკლიკებით პასუხი იხსნება.
-მაგალითად:
-<details open>
-    <summary>What is the maximum file upload size?</summary>
-    <p>No more than 2GB.</p>
-</details>
-
-
-open ატრიბუტი ნიშნავს, რომ ეს კითხვა გვერდის გახსნისთანავე გამოჩნდება გაშლილი.
-4. მობილურის ვერსია
-CSS-ის ბოლოში დაამატე:
-
-@media (max-width: 700px) {
-    .card {
-        width: 90%;
-        height: auto;
-        min-height: 509px;
-    }
-
-    .faq {
-        width: 85%;
-        padding-top: 60px;
-        padding-bottom: 50px;
-    }
+    font-weight: 400;
 }
